@@ -1,0 +1,20 @@
+{
+  "name": "se3040-lab03",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zour-yu/se3040-lab03.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/zour-yu/se3040-lab03/issues"
+  },
+  "homepage": "https://github.com/zour-yu/se3040-lab03#readme"
+}
